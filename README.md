@@ -17,4 +17,4 @@ Data folder contains 3 folders:
 
 Each one of the folders above has a group of folders, named with numbers form 0 to 6 initially, but in my case as I deleted 1 and 4 each one of the folders constains 5 folders with images of different emotions, 48x48 pixels in grayscale.
 
-//TODO
+Accuracy ~70%
